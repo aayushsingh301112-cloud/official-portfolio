@@ -67,33 +67,33 @@ const services = [
 
 const imageBase = `${import.meta.env.BASE_URL}images/`;
 
+
 const projects = [
   {
     title: 'AS Tiers',
-    // Keep the other existing properties
+    category: 'Discord systems',
+    description: 'A premium Minecraft tiering platform with custom Discord systems and automation.',
     image: `${imageBase}image.png`,
+    tags: ['Discord.js', 'Automation', 'Systems'],
   },
   {
     title: 'BladeTiers',
-    // Keep the other existing properties
+    category: 'Community tooling',
+    description: 'A Discord-based tiering system with testing workflows and community management.',
     image: `${imageBase}image copy 2.png`,
+    tags: ['Python', 'Bots', 'Workflows'],
   },
   {
     title: 'Website Projects',
-    // Keep the other existing properties
+    category: 'Web experiences',
+    description: 'Modern web experiences with responsive layouts and thoughtful interfaces.',
     image: `${imageBase}image copy.png`,
     gallery: [
       `${imageBase}image copy.png`,
       `${imageBase}image copy 3.png`,
     ],
+    tags: ['React', 'Web design', 'Responsive'],
   },
-];
-
-const process = [
-  ['01', 'Understand', 'Start with the idea, the people it is for, and what success should feel like.'],
-  ['02', 'Plan', 'Turn the moving parts into a clear, practical path from first sketch to first release.'],
-  ['03', 'Build', 'Make it real with care for the details, then test the moments that matter.'],
-  ['04', 'Improve', 'Deliver something useful and keep refining it as the project grows.'],
 ];
 
 function App() {
