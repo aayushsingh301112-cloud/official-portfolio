@@ -96,6 +96,13 @@ const projects = [
   },
 ];
 
+const process = [
+  ['01', 'Understand', 'We discuss your idea, goals, and what you want the project to achieve.'],
+  ['02', 'Plan', 'I organise the requirements and work out a clear direction for the project.'],
+  ['03', 'Build', 'I develop the solution, focusing on functionality, design, and details.'],
+  ['04', 'Deliver', 'I test the finished work and share the completed project with you.'],
+];
+
 function App() {
   const [activeRole, setActiveRole] = useState(0);
   const [menuOpen, setMenuOpen] = useState(false);
