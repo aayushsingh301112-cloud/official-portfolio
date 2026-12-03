@@ -65,28 +65,27 @@ const services = [
   },
 ];
 
+const imageBase = `${import.meta.env.BASE_URL}images/`;
+
 const projects = [
   {
     title: 'AS Tiers',
-    category: 'Discord systems',
-    description: 'A Discord-based tiering platform with custom bot functionality, testing systems, ticket workflows, and management features.',
-    image: '/images/image.png',
-    tags: ['Discord.js', 'Automation', 'Systems'],
+    // Keep the other existing properties
+    image: `${imageBase}image.png`,
   },
   {
     title: 'BladeTiers',
-    category: 'Community tooling',
-    description: 'A Discord tiering project involving bot development, automation, and community management systems.',
-    image: '/images/image copy 2.png',
-    tags: ['Python', 'Bots', 'Workflows'],
+    // Keep the other existing properties
+    image: `${imageBase}image copy 2.png`,
   },
   {
     title: 'Website Projects',
-    category: 'Web experiences',
-    description: 'Websites and web-based experiences designed and developed with a focus on clarity, personality, and use.',
-    image: '/images/image copy.png',
-    gallery: ['/images/image copy.png', '/images/image copy 3.png'],
-    tags: ['React', 'Web design', 'Responsive'],
+    // Keep the other existing properties
+    image: `${imageBase}image copy.png`,
+    gallery: [
+      `${imageBase}image copy.png`,
+      `${imageBase}image copy 3.png`,
+    ],
   },
 ];
 
